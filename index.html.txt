@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Demo Dashboard</title>
+<title> Dashboard</title>
 <style>
 body{
     font-family: Arial, sans-serif;
@@ -45,25 +45,25 @@ button{
 <body>
 
 <div class="card">
-    <h2>Demo Dashboard</h2>
+    <h2> Dashboard</h2>
     <p>Welcome, Pavel Chira</p>
 
-    <h4>Demo Balance</h4>
+    <h4>Main Balance</h4>
     <div class="balance">$30,000.00</div>
 
-    <button onclick="withdrawDemo()">Withdraw</button>
+    <button onclick="withdraw()">Withdraw</button>
 
     <p class="note">
-        DEMO ONLY - Not a real financial account.
+        For You To Be Able to Withdraw Apply for Pin.
     </p>
 </div>
 
 <script>
-function withdrawDemo(){
-    const pin = prompt("Enter Demo PIN");
+ withdraw(){
+    const pin = prompt("Enter PIN");
 
     if(pin === "1234"){
-        alert("Demo withdrawal request accepted.");
+        alert(" withdrawal request accepted.");
     }else{
         alert("Invalid PIN.");
     }
