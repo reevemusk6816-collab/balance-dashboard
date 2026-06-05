@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Dashboard</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f7fb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.card{
+    background:white;
+    padding:30px;
+    width:350px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+.balance{
+    font-size:42px;
+    font-weight:bold;
+    color:#2563eb;
+}
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    margin-top:20px;
+}
+.note{
+    margin-top:15px;
+    color:#666;
+    font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Demo Dashboard</h2>
+    <p>Welcome, Pavel Chira</p>
+
+    <h4>Demo Balance</h4>
+    <div class="balance">$30,000.00</div>
+
+    <button onclick="withdrawDemo()">Withdraw</button>
+
+    <p class="note">
+        DEMO ONLY - Not a real financial account.
+    </p>
+</div>
+
+<script>
+function withdrawDemo(){
+    const pin = prompt("Enter Demo PIN");
+
+    if(pin === "1234"){
+        alert("Demo withdrawal request accepted.");
+    }else{
+        alert("Invalid PIN.");
+    }
+}
+</script>
+
+</body>
+</html>
